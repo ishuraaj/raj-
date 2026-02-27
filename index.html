@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>RAJ Digital Store</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="https://checkout.razorpay.com/v1/checkout.js"></script>
+</head>
+<body>
+
+<header>
+  <h1>RAJ Digital Mega Store</h1>
+  <button onclick="openCart()">Cart (<span id="cart-count">0</span>)</button>
+</header>
+
+<section class="products">
+
+  <div class="product">
+    <h2>Mega Photography Bundle</h2>
+    <p>All presets + LUTs + editing course</p>
+    <h3>₹1999</h3>
+    <button onclick="addToCart('Mega Bundle',1999)">Add to Cart</button>
+  </div>
+
+  <div class="product">
+    <h2>Wedding LUT Pack</h2>
+    <p>20 Cinematic LUTs</p>
+    <h3>₹499</h3>
+    <button onclick="addToCart('Wedding LUT Pack',499)">Add to Cart</button>
+  </div>
+
+  <div class="product">
+    <h2>Instagram Reel Script Pack</h2>
+    <p>100 Viral Scripts</p>
+    <h3>₹299</h3>
+    <button onclick="addToCart('Reel Script Pack',299)">Add to Cart</button>
+  </div>
+
+</section>
+
+<div id="cart-modal" class="cart-modal">
+  <div class="cart-content">
+    <h2>Your Cart</h2>
+    <ul id="cart-items"></ul>
+    <h3>Total: ₹<span id="total-price">0</span></h3>
+    <button onclick="checkout()">Pay Now</button>
+    <button onclick="closeCart()">Close</button>
+  </div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
